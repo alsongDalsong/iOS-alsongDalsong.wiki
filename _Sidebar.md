@@ -1,6 +1,6 @@
 ## 📚 문서
 
-- [그라운드 룰](https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/그라운드룰)
+- [그라운드 룰](https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/그라운드-룰)
 
 ## 📋 회의록 & 회고
 
