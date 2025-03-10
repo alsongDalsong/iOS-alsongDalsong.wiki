@@ -4,5 +4,6 @@
 <summary><b>📌 Release 1.0.0</b></summary>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-ios11-alsongDalsong/wiki/250307-회의록">250307 회의록</a></li>
+  <li><a href="https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/2503010-회의록">250310 회의록</a></li>
 </ul>
 </details>
