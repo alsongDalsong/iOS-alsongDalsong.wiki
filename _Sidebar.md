@@ -14,5 +14,6 @@
   <li><a href="https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/2503021-회의록">250321 회의록</a></li>
   <li><a href="https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/2503024-회의록">250324 회의록</a></li>
   <li><a href="https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/2503028-회의록">250328 회의록</a></li>
+  <li><a href="https://github.com/alsongDalsong/iOS-alsongDalsong/wiki/250404-회의록">250404 회의록</a></li>
 </ul>
 </details>
